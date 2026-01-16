@@ -24,5 +24,37 @@
 
 1. **Clone the repository**:
 
-```bash
+
 git clone https://github.com/yashwantbist/EndlessGameSurvivor.git
+
+2. **Open in Unity Hub:**
+
+- Add the project to Unity Hub.
+
+- Open with Unity version 2021.3 LTS (recommended).
+
+3. **Play the Game:**
+
+- Open the scene located in Assets/Scenes/.
+
+- Press Play in the Unity Editor.
+
+**Controls** 
+
+- Arrow Keys / WASD – Move character
+
+- Spacebar – Jump
+
+- Collect items – Gain points or power-ups
+
+**Contributing**
+
+1. Fork the repository.
+
+2. Create your feature branch: git checkout -b feature/YourFeature
+
+3. Commit your changes: git commit -m "Add new feature"
+
+4. Push to the branch: git push origin feature/YourFeature
+
+5. Open a Pull Request.
